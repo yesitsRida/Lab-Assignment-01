@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HTML Questions and Common Errors</title>
+<style>
+body {
+  background-color:#fff8e7;
+  font-family:system-ui,sans-serif;
+  color:#180a0a;
+}
+th {
+  background-color:#f5f5f5;
+  font-size:1rem;
+}
+td {
+  font-size:1rem;
+}
+h1 {
+  font-size:1.6rem;
+}
+h2 {
+  font-size:1.3rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav aria-label="Primary navigation">
+<ul>
+<li><a href="index.html" aria-current="page">HTML Questions</a></li>
+<li><a href="analysis.html">Interaction Analysis</a></li>
+<li><a href="norman2klm.html">Norman–GOMS–KLM</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+ <h1>HTML Questions</h1>
+<h2>Types of Common HTML Errors</h2>
+
+<table border="1">
+<h2>Common HTML Errors and How to Fix Them</h2>
+<thead>
+<tr>
+<th scope="col">No.</th>
+<th scope="col">Error </th>
+<th scope="col">Incorrect Example</th>
+<th scope="col">Correct </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">1</th>
+<td>Missing lang attribute on &lt;html&gt;</td>
+<td>&lt;html&gt;</td>
+<td>&lt;html lang="en"&gt;</td>
+</tr>
+<tr>
+<th scope="row">2</th>
+<td>Missing charset meta tag</td>
+<td>&lt;head&gt;...&lt;/head&gt;</td>
+<td>&lt;meta charset="UTF-8"&gt;</td>
+</tr>
+<tr>
+<th scope="row">3</th>
+<td>Using placeholder instead of label</td>
+<td>&lt;input placeholder="Email"&gt;</td>
+<td>&lt;label for="email"&gt;Email&lt;/label&gt; &lt;input id="email"&gt;</td>
+</tr>
+<tr>
+<th scope="row">4</th>
+<td>Buttons without type attribute</td>
+<td>&lt;button&gt;Submit&lt;/button&gt;</td>
+<td>&lt;button type="submit"&gt;Submit&lt;/button&gt;</td>
+</tr>
+<tr>
+<th scope="row">5</th>
+<td>Using &lt;br&gt; for layout spacing</td>
+<td>Text&lt;br&gt;&lt;br&gt;More text</td>
+<td>Use proper paragraphs: &lt;p&gt;Text&lt;/p&gt;</td>
+</tr>
+<tr>
+<th scope="row">6</th>
+<td>Missing &lt;thead&gt; / &lt;tbody&gt; in tables</td>
+<td>&lt;table&gt;&lt;tr&gt;...&lt;/tr&gt;&lt;/table&gt;</td>
+<td>Use &lt;thead&gt; and &lt;tbody&gt; sections</td>
+</tr>
+<tr>
+<th scope="row">7</th>
+<td>Using &lt;hr&gt; instead of semantic separation</td>
+<td>&lt;hr&gt;</td>
+<td>Use &lt;section&gt; or headings instead</td>
+</tr>
+<tr>
+<th scope="row">8</th>
+<td>Not grouping related form fields</td>
+<td>Inputs without grouping</td>
+<td>Use &lt;fieldset&gt; and &lt;legend&gt;</td>
+</tr>
+<tr>
+<th scope="row">9</th>
+<td>Using &lt;span&gt; instead of heading elements</td>
+<td>&lt;span&gt;Title&lt;/span&gt;</td>
+<td>Use &lt;h2&gt;Title&lt;/h2&gt;</td>
+</tr>
+<tr>
+<th scope="row">10</th>
+<td>Missing &lt;title&gt; in &lt;head&gt;</td>
+<td>&lt;head&gt;...&lt;/head&gt;</td>
+<td>&lt;title&gt;HTML Questions&lt;/title&gt;</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<table border="1">
+<h2>Basic HTML Foundations Questions</h2> 
+<thead>
+<tr>
+<th scope="col">No.</th>
+<th scope="col">Question</th>
+<th scope="col">Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>What does HTML stand for?</td>
+<td>HyperText Markup Language</td>
+</tr>
+<tr>
+<td>2</td>
+<td>What is the purpose of the &lt;!DOCTYPE&gt; declaration?</td>
+<td>To tell the browser which HTML version is used</td>
+</tr>
+<tr>
+<td>3</td>
+<td>What tag is used for the main page heading?</td>
+<td>&lt;h1&gt;</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Difference between &lt;div&gt; and &lt;span&gt;?</td>
+<td>&lt;div&gt; is block-level, &lt;span&gt; is inline</td>
+</tr>
+<tr>
+<td>5</td>
+<td>What is semantic HTML?</td>
+<td>HTML that describes the meaning of content</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Why is semantic HTML important?</td>
+<td>It improves accessibility and structure</td>
+</tr>
+<tr>
+<td>7</td>
+<td>What does the &lt;footer&gt; element represent?</td>
+<td>Footer content for a page or section</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Correct way to label a form input?</td>
+<td>Use a &lt;label&gt; with a matching for and id</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<section>
+      <h2>Key Takeaways</h2>
+
+      <blockquote class="key-takeaway">
+        <p>
+          <strong>
+            The Keystroke-Level Model consists of seven primitive operators
+            (K, B, P, H, D, M, R) used to predict execution time for expert,
+            error-free interaction, and is a low-level instance of the GOMS framework.
+          </strong>
+        </p>
+      </blockquote>
+
+      <blockquote class="key-takeaway">
+        <p>
+          <strong>
+            KLM has only seven operators because it models execution,
+            not thinking about what to do.
+          </strong>
+        </p>
+      </blockquote>
+    </section>
+
+</main>
